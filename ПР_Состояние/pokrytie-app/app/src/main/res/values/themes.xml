@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Вид окна до первого показа Compose. Цвета экранов задает PokrytieTheme в ui/Theme.kt -->
+    <style name="Theme.Pokrytie" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

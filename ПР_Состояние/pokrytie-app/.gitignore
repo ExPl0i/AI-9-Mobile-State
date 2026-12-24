@@ -1,0 +1,8 @@
+# Результаты сборки и настройки отдельного компьютера
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+*.apk
+*.iml

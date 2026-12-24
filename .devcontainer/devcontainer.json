@@ -1,0 +1,22 @@
+{
+  "name": "Покрытие в кармане: Т5.Б1.2 Состояние и жизненный цикл",
+  "image": "mcr.microsoft.com/devcontainers/java:1-21-bookworm",
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": "16gb",
+    "storage": "32gb"
+  },
+  "containerEnv": {
+    "ANDROID_HOME": "/home/vscode/android-sdk",
+    "LANG": "C.UTF-8",
+    "LC_ALL": "C.UTF-8"
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "mathiasfrohlich.Kotlin"
+      ]
+    }
+  }
+}

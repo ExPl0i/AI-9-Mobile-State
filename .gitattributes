@@ -1,0 +1,7 @@
+# Концы строк: скрипты для Linux и Windows читаются каждый своей системой
+*.sh text eol=lf
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.png binary
+*.pptx binary
